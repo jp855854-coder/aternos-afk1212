@@ -1,0 +1,24 @@
+{
+  "host": "PeraSquad1.aternos.me",
+  "port": 63888,
+  "username": "AFK_Bot",
+  "version": "",
+  "onlineMode": false,
+  "antiAfk": {
+    "enabled": true,
+    "intervalSeconds": 30,
+    "jitterDegrees": 5,
+    "jump": true,
+    "sneak": true,
+    "swing": true,
+    "walk": false,
+    "chatMessage": ""
+  },
+  "antiTp": true,
+  "sitePassword": "12qw",
+  "controlKey": "6767",
+  "reconnect": {
+    "minDelayMs": 5000,
+    "maxDelayMs": 120000
+  }
+}

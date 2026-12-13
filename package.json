@@ -1,0 +1,16 @@
+{
+  "name": "aternos-afk-bot",
+  "version": "1.0.0",
+  "description": "Bot AFK que mantem um servidor Aternos online 24/7",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "minecraft-protocol": "^1.68.0",
+    "mineflayer": "^4.39.0"
+  }
+}

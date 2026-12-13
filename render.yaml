@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: aternos-afk
+    runtime: node
+    plan: free
+    startCommand: node bot.js
+    healthCheckPath: /
