@@ -1,6 +1,6 @@
 {
   "host": "bomboclat1.aternos.me",
-  "port": 48484,
+  "port": "48484",
   "username": "AFK_BOT",
   "version": "",
   "onlineMode": false,
